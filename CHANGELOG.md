@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30
+
+- Updated shop hours in the footer on Home, History, and Special Order to Tuesday–Saturday 10:00am–5:00pm.
+
 ## 2026-07-17
 
 - Updated the Special Order form Formspree endpoint to `https://formspree.io/f/xwvglzdd` (new email recipient).
