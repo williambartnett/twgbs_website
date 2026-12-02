@@ -1,4 +1,4 @@
-# Changelog
+# Changelog  ## 2026-12-01  - Updated shop hours in the footer on Home, History, and Special Order to Monday–Saturday 10:00am–5:00pm (now open Mondays).
 
 ## 2026-11-30
 
